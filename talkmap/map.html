@@ -40,7 +40,12 @@
     			markers.addLayer(marker);
     		}
     		map.addLayer(markers);
-    		map.zoomIn();
+			var bounds = markers.getBounds();
+			if (map.getSize().x < 800 && bounds.isValid()) {
+				map.fitBounds(bounds, {padding: [20, 20]});
+			} else {
+				map.zoomIn();
+			}
     	</script>
     </body>
     </html>

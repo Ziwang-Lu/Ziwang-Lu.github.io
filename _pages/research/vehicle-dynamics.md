@@ -13,14 +13,13 @@ and coordinated motion control.-->
 
 Tire dynamics provides the critical link between powertrain operation and overall vehicle motion, as tire–road forces ultimately determine how propulsion and braking commands translate into vehicle movement. His research investigates transient tire dynamics, tire force estimation, and vehicle controllability to characterize the effects of tire behavior and actuator dynamics on vehicle motion. Building on these foundations, he explores tire-force-informed vehicle motion control and the coordination of powertrain, steering, and braking systems to improve vehicle stability, maneuverability, and motion-tracking performance.
 
-<div style="display:flex; gap:24px; width:100%; align-items:flex-start;">
+<div class="research-figures">
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/Tire_Force_Estimator.jpg' | relative_url }}"
-           alt="Experimental Platform for Transmission Control"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Experimental Platform for Transmission Control">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -31,10 +30,9 @@ Tire dynamics provides the critical link between powertrain operation and overal
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/ClosedLoopControlDiagram.jpg' | relative_url }}"
-           alt="Real Vehicle"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Real Vehicle">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -52,14 +50,13 @@ Tire dynamics provides the critical link between powertrain operation and overal
 
 ## Experimental Platform
 
-<div style="display:flex; gap:24px; width:100%; align-items:flex-start;">
+<div class="research-figures">
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/Tire_testbench.png' | relative_url }}"
-           alt="Experimental Platform for Transmission Control"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Experimental Platform for Transmission Control">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -70,10 +67,9 @@ Tire dynamics provides the critical link between powertrain operation and overal
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/vehicle-dynamics.jpg' | relative_url }}"
-           alt="Real Vehicle"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Real Vehicle">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -88,7 +84,7 @@ Tire dynamics provides the critical link between powertrain operation and overal
 
 <!-- Replace the video below with a relevant vehicle dynamics demo. -->
 
-<div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 24px; width:100%;">
+<div class="research-videos">
 
   <!-- Video 1 -->
   <div style="min-width:0; margin:0; padding:0; display:flex; flex-direction:column;">

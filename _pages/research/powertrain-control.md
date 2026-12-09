@@ -13,14 +13,13 @@ efficiency, drivability, and system-level performance.-->
 
 Building on component-level transmission optimization and control, his research extends to coordinated powertrain control and energy management for hybrid vehicles. He investigates engine-start control, multi-source power coordination, and predictive energy management to balance dynamic performance, energy efficiency, and drivability under varying operating conditions. By combining physics-based modeling, optimal control, and data-driven methods, he develops control strategies that coordinate power sources across different operating conditions and time scales.
 
-<div style="display:flex; gap:24px; width:100%; align-items:flex-start;">
+<div class="research-figures">
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/P2Architechture.jpg' | relative_url }}"
-           alt="Experimental Platform for Transmission Control"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Experimental Platform for Transmission Control">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:4px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -31,10 +30,9 @@ Building on component-level transmission optimization and control, his research 
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/P2_Results.jpg' | relative_url }}"
-           alt="Real Vehicle"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Real Vehicle">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:4px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -47,10 +45,9 @@ Building on component-level transmission optimization and control, his research 
 
  <figure style="flex:1; min-width:0; margin:4px; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/FeaturesSelected.jpg' | relative_url }}"
-           alt="Real Vehicle"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Real Vehicle">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:4px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -66,14 +63,13 @@ Building on component-level transmission optimization and control, his research 
 
 
 ## Experimental Platform
-<div style="display:flex; gap:24px; width:100%; align-items:flex-start;">
+<div class="research-figures">
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:200px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image research-figure-image--short">
       <img src="{{ '/images/research/HardwareInLoop.jpg' | relative_url }}"
-           alt="Experimental Platform for Transmission Control"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Experimental Platform for Transmission Control">
     </div>
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
       Hardware In Loop
@@ -83,10 +79,9 @@ Building on component-level transmission optimization and control, his research 
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:200px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image research-figure-image--short">
       <img src="{{ '/images/research/powertrain-control.jpg' | relative_url }}"
-           alt="Real Vehicle"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Real Vehicle">
     </div>
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
       Test Bench

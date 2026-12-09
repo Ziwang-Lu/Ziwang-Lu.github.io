@@ -36,14 +36,13 @@ His research focuses on transmission architecture and parameter optimization, as
      alt="RealVehicle_final"
      style="width:50%; max-width:800px;">-->
 
-<div style="display:flex; gap:24px; width:100%; align-items:flex-start;">
+<div class="research-figures">
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/Transmission_testbench.jpg' | relative_url }}"
-           alt="Experimental Platform for Transmission Control"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Experimental Platform for Transmission Control">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
@@ -54,10 +53,9 @@ His research focuses on transmission architecture and parameter optimization, as
 
   <figure style="flex:1; min-width:0; margin:0; display:flex; flex-direction:column;">
 
-    <div style="width:100%; height:300px; display:flex; align-items:center; justify-content:center;">
+    <div class="research-figure-image">
       <img src="{{ '/images/research/RealVehicle_final.png' | relative_url }}"
-           alt="Real Vehicle"
-           style="width:100%; height:100%; object-fit:contain; display:block;">
+           alt="Real Vehicle">
     </div>
 
     <figcaption style="width:100%; box-sizing:border-box; margin:0px 0 0; text-align:center; font-family:inherit; font-size:0.9em; font-weight:600; line-height:1.5;">
