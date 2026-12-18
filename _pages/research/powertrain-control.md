@@ -91,11 +91,6 @@ Building on component-level transmission optimization and control, his research 
 
 </div>
 
-<video controls preload="metadata" width="100%">
-  <source src="{{ '/files/videos/Trailor_test.mp4' | relative_url }}"
-          type="video/mp4">
-</video>
-
 Developed the high- and low-voltage electrical architecture, electric-drive system, and vehicle-level control strategies for an electric trailer; completed the prototype vehicle development, forming a road-coupled hybrid powertrain system with the towing vehicle.
 
 <!--<img src="{{ '/images/research/powertrain-control.jpg' | relative_url }}"
